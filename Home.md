@@ -33,11 +33,11 @@ Below, we summarize some of the myriad responsibilities towards which the Founda
 
 Major exchanges require a counterparty and access to a project's technical support/developer relations team so that in the event when things go wrong, they have someone to go to. Handshake's greatest strength is also its greatest weakness in this regard. No core team means that exchanges have no party to interact with, and this was one of the problems that caused Grin to die a slow death. By having a legal entity backing this Foundation, it can serve a functional purpose by interfacing with exchanges to get Handshake across a critical milestone that every coin must get past.
 
+Of course, solving liquidity isn't the exclusive right of centralized exchange gatekeepers. It's solvable with DeFi as well. Since the Foundation's members are native users of DeFi applications, the Foundation additionally would seek alternate routes to reach Destination: Liquid HNS.
+
 ## Maintain, performance-improve, and audit to productionize hnsd app
 
-This is one of the most important responsibilities that the Foundation intends to steward and see delivered. Hnsd, Handshake’s SPV resolver for decentralized name resolution, requires additional core development attention and third-party auditing to be ready for major usage. Meaning, after this is production-ready, a point-and-click hnsd app for all platforms would allow users to browse the web and resolve Handshake names locally on a totally decentralized p2p system without ever experiencing any noticeable delay compared to browsing on the traditional web. It goes without saying that this work would be open-source and pushed upstream to hnsd. 
-
-Another key improvement proposal is to allow for saving headers to disk: Issue #61.
+This is one of the most important responsibilities that the Foundation intends to steward and see delivered. Hnsd, Handshake’s SPV resolver for decentralized name resolution, requires additional core development attention and third-party auditing to be ready for major usage. Meaning, after this is production-ready, a point-and-click hnsd app for all platforms would allow users to browse the web and resolve Handshake names locally on a totally decentralized p2p system without ever experiencing any noticeable delay compared to browsing on the traditional web. It goes without saying that this work would be open-source and pushed upstream to hnsd.
 
 The Foundation seeks to fund the completion of this type of work. Productionizing hnsd is extremely powerful and would lead to Handshake’s killer use case. 
 

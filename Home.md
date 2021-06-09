@@ -1,6 +1,6 @@
 # Overview
 
-The dWeb Foundation is focused on the mainstream adoption of Handshake: the Decentralized Web (dWeb) Foundation, a new private Singaporean entity that functions as a nonprofit charitable organization that conducts its activities in a transparent way that’s accountable to the Handshake community. It provides grants to support Handshake integrations, third-party services such as mobile applications, and core development. 
+The dWeb Foundation is focused on the mainstream adoption of Handshake: the Decentralized Web (dWeb) Foundation, a new private Singaporean entity that functions as a nonprofit charitable organization. It conducts its activities in a transparent way that’s accountable to the Handshake community and provides grants to support the main pillars of Handshake's ecosystem: integrations, liquidity, third-party services such as mobile applications, and core development.
 
 What follows is an informal overview of the dWeb Foundation, covering two major topics: how the Foundation is funded, and what its funds will be used for. This Foundation is just one of many entities that was formed by active members of the Handshake community. It operates alongside other community-organized initiatives and startups like HNS Fund, Impervious, Kyokan, and Handshake Institute, which are each filling various gaps that come between Handshake and mass adoption.
 Organizational Structure

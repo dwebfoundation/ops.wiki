@@ -15,7 +15,7 @@ Chjango Unchained received no HNS allocation outside of the faucet airdrop. Jeha
 
 The primary source of funding will come from private donations from community members interested in the work that we are proposing to do.
 
-The Foundation’s current founding donors who have either given verbal commitments to or have already funded it include Vinny Lingham, Jun Dam, Handshake Jesus, Kenetic Capital, Jim Yang, and myself.
+The Foundation’s current founding donors who have funded the Foundation are Jun Dam, Handshake Jesus, and Kenetic Capital.
 
 ## Flare Grant
 

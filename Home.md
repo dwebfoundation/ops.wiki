@@ -58,7 +58,8 @@ In addition, the Foundation seeks to facilitate Handshake integration into major
 Most open-source orgs who have been given significant HNS allocations as the incentive for them to claim their names haven’t done so yet because they don’t know about it. As such, someone needs to tell each of them about it, while doing it in a way that convinces them this thing is not a scam. Getting developers and open-source organizations to claim their reserved names, and subsequently, their airdrops, would be a manual process, and can be a responsibility that the Foundation can help fill.
 
 Although the idea of meritocracy and the expectation that “if you build it, they will come” is pervasive in Handshake, because it was true of Bitcoin, it may not necessarily come without some form of guidance from teams actively working to make this happen. Handshake was not launched in 2009 like Bitcoin was. It is 2021, in the middle of a bull market, and every new coin almost certainly has a core team, a foundation, and a charismatic spiritual leader with huge treasuries to deploy millions of dollars into marketing, community development, paying-to-play to get major integrations, and more. This Foundation was not incorporated for want of money or for creating a centralizing force for an otherwise leaderless project. This Foundation was created in order to get Handshake across the first and most difficult hurdle: solving the onramp/liquidity problem. The last thing anyone in this community wants is for Handshake to go in the way of Grin. The establishment of this Foundation helps to ensure that Handshake doesn’t.
-Fund Management
+
+# Fund Management
 
 The Foundation’s treasury will be controlled by multisig addresses for each cryptocurrency under management (e.g. HNS, FLR, BTC, ETH, etc.). 
 

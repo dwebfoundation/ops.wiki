@@ -72,9 +72,3 @@ We see the emergence of the dWeb Foundation, HNS Fund, and the Handshake Institu
 The idea of members of a cryptocurrency community stepping up and putting in sweat equity without being employed by a central team is a testament to the robustness of this project. It’s unprecedented, with the exception of the early Bitcoin community, as the early Handshake community is repeating some of the patterns of how the former had self-organized. We’ve only marched past the first year mark for Handshake, which means there’s very high chances that this project will take off at an exponential rate once it’s reached maturation.
 
 It would be an honor for dWeb Foundation to be one of the organizations standing side-by-side with you, its earliest adopters, when that time comes.
-
-### Acknowledgements
-
-The format and structure of this post was inspired heavily by the Sia Foundation proposal. Thank you David Vorick for bringing that to my attention.
-
-I’d like to give huge thanks to Taylor, Chris, and Casey for volunteering their man hours to help the Foundation bootstrap its design, logo, and branding needs—all unpaid so far. And thank you to Clincy Cheung, who has helped us do cold outreach to potential name claimers with huge HNS allocations like Wikipedia and EFF to prompt them to claim their names—all unpaid so far.
